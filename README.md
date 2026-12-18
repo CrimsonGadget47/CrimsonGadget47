@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm CrimsonGadget47
 
-<!--
-**CrimsonGadget47/CrimsonGadget47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · Exploring functional programming
 
-Here are some ideas to get you started:
+I'm a graphics programmer. There is no place like ~. Writing from Palo Alto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 🔭 Currently building a small CLI tool
+- 🌱 Learning Mandarin and Bulgarian
+- 🎯 Interested in performance and databases
+- 🗣️ Speaks Ukrainian, Czech & a bit of Thai
+
+## What I'm up to
+
+- 🧪 Exploring testing
+- 🔨 Building a browser extension
+
+## Things I'm into
+
+- performance
+- databases
+- testing
+
+## Daily drivers
+
+- Haskell, Java, Java & Kotlin, Python & Django, HTML & CSS, JavaScript & Node.js
